@@ -8,6 +8,8 @@
      Obs: O Kali está em lab de teste. Não a senha de **root** para facilitar o acesso. 
      Não há nada de importante no lab. <br>
 
+**Consulta de informação de domínio** <br>
+
 - Descobrir IP do alvo (Terminal)<br>
   dig -t MX [URL do alvo] <br>
 
