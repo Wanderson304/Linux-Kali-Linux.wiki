@@ -5,7 +5,7 @@
      Os dados em colchetes devem ser alterados para seu contexto atual.
      Os traços (--) não faz parte dos comandos.
 
-     O Kali está em lab de teste. Não a senha de **root** para facilitar o acesso. Não há nada de importante no lab. <br>
+     O Kali está em lab de teste. Não a senha de **root** para facilitar o acesso. <br> Não há nada de importante no lab. <br>
 
 - Descobrir IP do alvo (Terminal)<br>
   dig -t MX [URL do alvo] <br>
