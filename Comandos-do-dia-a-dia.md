@@ -8,6 +8,9 @@
 - Descobrir IP do alvo (Terminal)<br>
   dig -t MX [URL do alvo] <br>
 
+- Informações detalhada do alvo web <br>
+  whois [URL do alvo] <br>
+
 
 
 
